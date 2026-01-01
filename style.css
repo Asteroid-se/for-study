@@ -1,0 +1,128 @@
+/* Genel Ayarlar */
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Navigasyon Stil */
+.navbar {
+    background: rgba(44, 62, 80, 0.95);
+    transition: all 0.3s;
+}
+
+/* Arka Plan Renk Kombinasyonu (Gradient) */
+.masthead {
+    background: linear-gradient(135deg, #2c3e50 0%, #4b0082 100%);
+    padding: 180px 0 120px;
+}
+
+#contact {
+    background: linear-gradient(135deg, #4b0082 0%, #2c3e50 100%);
+    padding: 100px 0;
+}
+
+/* Portfolyo Kart Animasyonları */
+.portfolio-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    
+}
+
+.portfolio-card:hover {
+    transform: scale(1.05);
+}
+
+.portfolio-img-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+/* Form Tasarımı */
+.custom-input {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white !important;
+}
+
+.custom-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Buton Özelleştirme */
+.btn-primary {
+    background-color: #ffc107;
+    border: none;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.btn-primary:hover {
+    background-color: #e0ac06;
+}
+.section-heading{
+    padding: 10px;
+    color: rgb(0, 0, 0);
+}
+.section-heading1{
+    padding: 10px;
+    color: rgb(233, 212, 212);
+}
+/* Ekip Stilleri */
+.team-member {
+    padding: 30px 15px;
+    transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+}
+
+.team-img-container img {
+    width: 200px;
+    height: 200px;
+    border: 7px solid rgba(0, 0, 0, 0.05);
+    object-fit: cover;
+}
+
+.btn-social {
+    height: 2.5rem;
+    width: 2.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.btn-social:hover {
+    background-color: #ffc107; /* Portfolyodaki sarı tonuyla uyumlu */
+    color: white;
+}
+/* Portfolyo Arka Planı */
+#portfolio {
+    background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                url('assets/img/back.jpg'); /* Buraya kendi resmini koy */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Kaydırırken sabit kalma efekti (isteğe bağlı) */
+}
+
+/* Ekip Bölümü Arka Planı */
+#team {
+    /* Koyu bir arka plan tercih edersen yazıları beyaz yapmalısın */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('assets/img/back3.jpg'); /* Buraya kendi resmini koy */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white; /* Arka plan koyu olduğu için yazıları beyaz yaptık */
+}
+
+/* Ekip bölümündeki alt başlığı da beyaz yapmak için: */
+#team .text-muted {
+    color: #ddd !important;
+}
